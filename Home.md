@@ -31,5 +31,5 @@ In order to start the shiny app, the following function needs to be ran in R:
 infercnvApp::infercnvApp()
 ``` 
 The app will then open in a browser and look like so: 
-<img align="left" src="images/HomePage.png" width="400" />
+<img align="left" src="images/HomePage.png" width="90%" />
 
