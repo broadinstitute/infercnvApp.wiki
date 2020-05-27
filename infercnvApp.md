@@ -7,6 +7,7 @@ This is an R shiny app created as a user friendly way to run the R package infer
 - [Intro](#intro)
 - [Installing](#installing)
 - [Running](#running)
+- [Structure](#structure)
 
 # Installing
 
@@ -32,4 +33,8 @@ infercnvApp::infercnvApp()
 ``` 
 The app will then open in a browser and look like so: 
 <img align="left" src="images/HomePage.png" width="90%" />
+
+
+# Structure
+
 
