@@ -12,13 +12,13 @@ This is an R shiny app created as a user friendly way to run the R package infer
 
 ### Installing within R 
 InfercnvApp can be installed within R using **devtools**. You can use the following commands from within R to do so: 
-```
+```R
 library("devtools")
 devtools::install_github("broadinstitute/infercnvApp")
 ```
 ### GitHub source installation 
-Alternaticvly, the infercnvApp package repository can be cloned from GitHub and installed like so:
-```
+Alternatively, the infercnvApp package repository can be cloned from GitHub and installed like so:
+```bash
 git clone https://github.com/broadinstitute/infercnvApp.git
 cd infercnvApp
 R
@@ -26,4 +26,9 @@ R
 ```
 
 # Running
+In order to start the shiny app, the following function needs to be ran in R: 
+```R 
+infercnvApp::infercnvApp()
+``` 
+The app will then open in a browser. 
 
