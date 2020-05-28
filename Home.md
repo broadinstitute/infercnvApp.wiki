@@ -45,7 +45,7 @@ The app will then open in a browser and look like so:
 </p>
 
 
-
+&nbsp;&nbsp;
 # Structure
 
 App Structure 
