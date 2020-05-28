@@ -16,6 +16,7 @@ This is an R shiny app created as a user friendly way to run the R package infer
     + [Upload Files And Settings](#upload-files-and-settings)
     + [Analysis Output](#analysis-output)
     + [Bayesian Analysis Output](#bayesian-analysis-output)
+    + [Dynamic Plots](#dynamic-plots)
 
 &nbsp;
 
