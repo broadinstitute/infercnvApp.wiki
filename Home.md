@@ -42,7 +42,7 @@ infercnvApp::infercnvApp()
 The app will then open in a browser and look like so: 
 
 <p align="center">
-    <img align="left" src="images/HomePage.png" width="90%" hight="90%" />
+    <img width="90%" hight="90%" src="images/HomePage.png" />
 </p>
 
  
