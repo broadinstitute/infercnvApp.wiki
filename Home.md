@@ -117,5 +117,6 @@ The filtering takes into account chromosomes and the clusters or subclusters tha
 ### Bayesian Analysis Output 
 If infercnv was ran with the Hidden Markov Model option, then a subsequent bayesian analysis is preformed and the **Bayesian Analysis Output** outputs a figure that shows the probability of each CNA not being normal. 
 
+Additionally, posterior probability plots are generated and and viewable in the **Probability Plots** tab. For each predicted CNA region, the posterior probability of the entire CNA region belonging to each of the 6 or 3 states is plotted in cnvProbs.pdf, along with posterior probability of each cell line belonging to each state in cellProbs.pdf. More information can be found [here](https://github.com/broadinstitute/infercnv/wiki/Bayesian-Network-Latent-Mixture-Model)
 
 
