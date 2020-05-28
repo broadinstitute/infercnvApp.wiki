@@ -15,6 +15,7 @@ This is an R shiny app created as a user friendly way to run the R package infer
     + [Home](#home)
     + [Upload Files And Settings](#upload-files-and-settings)
     + [Analysis Output](#analysis-output)
+    + [Bayesian Analysis Output](#bayesian-analysis-output)
 
 &nbsp;
 
@@ -104,13 +105,16 @@ The basic settings are under the **Options** tab, while more advanced user setti
 The **Analysis Output** tab is where the outputs for infercnv can be viewed. 
 
 ### Main Analysis Output 
-The **Main Analysis Output** sub-tab is where the final output, along with the preliminary output figures can be viewed. The **Median Filter Output**. sub-tab is an option for an add-on [median filtering](https://github.com/broadinstitute/inferCNV/wiki/De-noising-Filters) that can be applied to smooth the visual output of inferCNV.
+The **Main Analysis Output** sub-tab is where the final output, along with the preliminary output figures can be viewed. 
+The **Median Filter Output**. sub-tab is an option for an add-on [median filtering](https://github.com/broadinstitute/inferCNV/wiki/De-noising-Filters) that can be applied to smooth the visual output of inferCNV.
 The filtering takes into account chromosomes and the clusters or subclusters that have been defined as boundaries. It also keeps the hierarchical clustering previously defined intact in order for it to be representative of how it was obtained.
 
 
+### HMM Analysis Output 
+ If infercnv is ran with the HMM option, the **HMM Analysis Output** tab will output a figure revealing CNV states as predicted by the Hidden Markov Model (HMM). 
+ Infercnv currently supports two models for HMM-based CNV prediction, what we refer to as the i3 and i6 models.
 
-
-
+### Bayesian Analysis Output 
 
 
 
