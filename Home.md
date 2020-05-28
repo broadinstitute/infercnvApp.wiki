@@ -1,5 +1,5 @@
 &nbsp;
-<h1 align="center">infercnvApp</h1>
+<h1 align="center">InfercnvApp</h1>
 &nbsp;&nbsp;
 
 # Intro
