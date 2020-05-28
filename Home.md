@@ -105,6 +105,10 @@ The basic settings are under the **Options** tab, while more advanced user setti
 ## Analysis Output 
 The **Analysis Output** tab is where the outputs for infercnv can be viewed. 
 
+<p align="center">
+    <img width="90%" hight="90%" src="images/AnalysisOutput.png" />
+</p>
+
 ### Main Analysis Output 
 The **Main Analysis Output** sub-tab is where the final output, along with the preliminary output figures can be viewed. 
 The **Median Filter Output**. sub-tab is an option for an add-on [median filtering](https://github.com/broadinstitute/inferCNV/wiki/De-noising-Filters) that can be applied to smooth the visual output of inferCNV.
