@@ -47,6 +47,7 @@ The app will then open in a browser and look like so:
 
  
 &nbsp
+
 # Structure
 
 At the top of the app, there are the following three tabs:
