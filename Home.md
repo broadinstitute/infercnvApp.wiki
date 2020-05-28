@@ -39,7 +39,7 @@ In order to start the shiny app, the following function needs to be ran in R:
 ```R 
 infercnvApp::infercnvApp()
 ``` 
-The app will then open in a browser and look like so: 
+Once the function is ran, the app will open in a browser and main page will appear like so: 
 
 <p align="center">
     <img width="90%" hight="90%" src="images/HomePage.png" />
@@ -49,7 +49,15 @@ The app will then open in a browser and look like so:
 
 ## Structure
 
-At the top of the app, there are the following three tabs:
+At the top of the app, there are there tabs; **Home**, **Upload Files And Settings**, **Analysis Output**
+
+
+### Home 
+
+The **Home** tab provides information about running infercnv and about each step of the analysis process in several sub-tabs. 
+
 <p align="center">
-    <img width="90%" hight="90%" src="images/HomePage-mainTabsSmall.png" />
+    <img width="90%" hight="90%" src="images/HomeTab.png" />
 </p>
+
+The **Running infercnv** tab includes insight into the many settings and options available in running infercnv, from the basic to the more advanced settings and options. 
