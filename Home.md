@@ -71,4 +71,19 @@ The **Running infercnv** tab includes insight into the many settings and options
 **Session Info** shows the information about the current R session, providing information about R, the Operating System, and loaded or attached R packages. 
 
 
+### Upload Files And Settings
+
+
+**Upload Files And Settings** is where infercnv's 2-step protocol is preformed, the user can upload their data files and run infercnv. 
+
+### Step1: Upload Files 
+Here users can upload their **Raw Counts Matrix**, **Gene Order File**, and 
+
+
+
+
+
+
+
+
 
