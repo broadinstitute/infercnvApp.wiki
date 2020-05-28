@@ -127,7 +127,8 @@ CNA regions identified by the HMM are filtered out if the CNA region's posterior
 This threshold can be adjusted by setting the Bayes Max Probability of Normal State argument to a value between 0 and 1 in InferCNV's analysis options. The **Dynamic Plots** allows the user to adjust this threshold value and visualize how the new value changes what CNAs are kept and removed. 
 
 
-
+### Supplemental
+If infercnv was ran with the HMM and Bayesian mixture model option, diagnostic plots are created. The **Diagnostic Plots** tabs shows several different kinds of Bayesian diagnostic plots used to assess performance, convergence, and providing credibility intervals of the Bayesian mixture model on the identified CNAs. These plots tend to be more complex and difficult to interpret. 
 
 
 
