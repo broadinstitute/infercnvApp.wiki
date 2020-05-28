@@ -78,6 +78,10 @@ The **Running infercnv** tab includes insight into the many settings and options
 ### Step1: Upload Files 
 There are several files that may be needed depending on the analysis. Here users can upload their **Raw Counts Matrix**, **Sample Annotation File**, and **Gene Order File**. Additional information about these input files can be found [here](https://github.com/broadinstitute/inferCNV/wiki/File-Definitions)
 
+<p align="center">
+    <img width="90%" hight="90%" src="images/Step1.png" />
+</p>
+
 #### Raw Counts Matrix 
 InferCNV is compatible with both smart-seq2 and 10x single cell transcriptome data, and presumably other methods (not tested). The counts matrix can be generated using any conventional single cell transcriptome quantification pipeline, yielding a matrix of genes (rows) vs. cells (columns) containing assigned read counts.
 
