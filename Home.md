@@ -12,7 +12,8 @@ This is an R shiny app created as a user friendly way to run the R package infer
 - [Intro](#intro)
 - [Installing](#installing)
 - [Running](#running)
-    + [Structure](#structure)
+    + [Home](#home)
+    + [Upload Files And Settings](#upload-files-and-settings)
 
 &nbsp;
 
@@ -47,12 +48,10 @@ Once the function is ran, the app will open in a browser and main page will appe
 
  
 
-## Structure
-
 At the top of the app, there are there tabs; **Home**, **Upload Files And Settings**, **Analysis Output**
 
 
-### Home 
+## Home 
 
 The **Home** tab provides information about running infercnv and about each step of the analysis process in several sub-tabs. 
 
@@ -71,19 +70,26 @@ The **Running infercnv** tab includes insight into the many settings and options
 **Session Info** shows the information about the current R session, providing information about R, the Operating System, and loaded or attached R packages. 
 
 
-### Upload Files And Settings
+## Upload Files And Settings
 
 
 **Upload Files And Settings** is where infercnv's 2-step protocol is preformed, the user can upload their data files and run infercnv. 
 
 ### Step1: Upload Files 
-Here users can upload their **Raw Counts Matrix**, **Gene Order File**, and 
+There are several files that may be needed depending on the analysis. Here users can upload their **Raw Counts Matrix**, **Sample Annotation File**, and **Gene Order File**. Additional information about these input files can be found [here](https://github.com/broadinstitute/inferCNV/wiki/File-Definitions)
+
+#### Raw Counts Matrix 
+InferCNV is compatible with both smart-seq2 and 10x single cell transcriptome data, and presumably other methods (not tested). The counts matrix can be generated using any conventional single cell transcriptome quantification pipeline, yielding a matrix of genes (rows) vs. cells (columns) containing assigned read counts.
+
+#### Sample Annotation File
+The sample annotation file is used to define the different cell types, and optionally, indicating how the cells should be grouped according to sample (ie. patient). The format is simply two columns, tab-delimited, and there is no column header.
+
+#### Gene Order Files 
+The gene ordering file provides the chromosomal location for each gene. The format is tab-delimited and has no column header, simply providing the gene name, chromosome, and gene span. 
 
 
-
-
-
-
+### Step 2: Settings And Run Analysis 
+After the users files are uploaded in the first step, the user can adjust the settings and run infercnv.
 
 
 
