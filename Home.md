@@ -95,7 +95,9 @@ The gene ordering file provides the chromosomal location for each gene. The form
 ### Step 2: Settings And Run Analysis 
 After the users files are uploaded in the first step, the user can adjust the settings and run infercnv.
 The basic settings are under the **Options** tab, while more advanced user setting are found under the **Advacned Options** tab. The **Misc** tab holds additional miscellaneous settings. 
-
+<p align="center">
+    <img width="90%" hight="90%" src="images/Step2.png" />
+</p>
 
 ## Analysis Output 
 The **Analysis Output** tab is where the outputs for infercnv can be viewed. 
