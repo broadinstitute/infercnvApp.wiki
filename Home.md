@@ -112,10 +112,10 @@ The filtering takes into account chromosomes and the clusters or subclusters tha
 
 ### HMM Analysis Output 
  If infercnv is ran with the HMM option, the **HMM Analysis Output** tab will output a figure revealing CNV states as predicted by the Hidden Markov Model (HMM). 
- Infercnv currently supports two models for HMM-based CNV prediction, what we refer to as the i3 and i6 models.
+ Infercnv currently supports two models for HMM-based CNA prediction, what we refer to as the i3 and i6 models.
 
 ### Bayesian Analysis Output 
-
+If infercnv was ran with the Hidden Markov Model option, then a subsequent bayesian analysis is preformed and the **Bayesian Analysis Output** outputs a figure that shows the probability of each CNA not being normal. 
 
 
 
