@@ -93,3 +93,18 @@ After the users files are uploaded in the first step, the user can adjust the se
 The basic settings are under the **Options** tab, while more advanced user setting are found under the **Advacned Options** tab. The **Misc** tab holds additional miscellaneous settings. 
 
 
+## Analysis Output 
+The **Analysis Output** tab is where the outputs for infercnv can be viewed. 
+
+### Main Analysis Output 
+The **Main Analysis Output** sub-tab is where the final output, along with the preliminary output figures can be viewed. The **Median Filter Output**. sub-tab is an option for an add-on [median filtering](https://github.com/broadinstitute/inferCNV/wiki/De-noising-Filters) that can be applied to smooth the visual output of inferCNV.
+The filtering takes into account chromosomes and the clusters or subclusters that have been defined as boundaries. It also keeps the hierarchical clustering previously defined intact in order for it to be representative of how it was obtained.
+
+
+
+
+
+
+
+
+
