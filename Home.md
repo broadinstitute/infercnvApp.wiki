@@ -40,12 +40,13 @@ In order to start the shiny app, the following function needs to be ran in R:
 infercnvApp::infercnvApp()
 ``` 
 The app will then open in a browser and look like so: 
+
 <p align="center">
     <img align="left" src="images/HomePage.png" width="90%" hight="90%" />
 </p>
 
 
 &nbsp;&nbsp;
-# Structure
+<h1>Structure</h1>
 
 App Structure 
