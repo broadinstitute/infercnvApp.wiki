@@ -61,3 +61,14 @@ The **Home** tab provides information about running infercnv and about each step
 </p>
 
 The **Running infercnv** tab includes insight into the many settings and options available in running infercnv, from the basic to the more advanced settings and options. 
+
+**Infercnv Figures** has information on interpreting the figure that is output by the infercnv analysis. 
+
+**Example Data** tab gives the final output when running infercnv using the provided example data. It also provides links to additional example data with the output figures for those as well.
+
+**Citation** contains the citation information for infercnv, along with several other citations that were used for the creation of infercnv. 
+
+**Session Info** shows the information about the current R session, providing information about R, the Operating System, and loaded or attached R packages. 
+
+
+
