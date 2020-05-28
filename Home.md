@@ -120,3 +120,18 @@ If infercnv was ran with the Hidden Markov Model option, then a subsequent bayes
 Additionally, posterior probability plots are generated and and viewable in the **Probability Plots** tab. For each predicted CNA region, the posterior probability of the entire CNA region belonging to each of the 6 or 3 states is plotted in cnvProbs.pdf, along with posterior probability of each cell line belonging to each state in cellProbs.pdf. More information can be found [here](https://github.com/broadinstitute/infercnv/wiki/Bayesian-Network-Latent-Mixture-Model)
 
 
+### Dynamic Plots 
+
+CNA regions identified by the HMM are filtered out if the CNA region's posterior probability of being normal exceeds a specified threshold. This combats possibility of miss identified CNAs by removing CNAs that are most likely to be normal and not a true CNA events.
+This threshold can be adjusted by setting the Bayes Max Probability of Normal State argument to a value between 0 and 1 in InferCNV's analysis options. The **Dynamic Plots** allows the user to adjust this threshold value and visualize how the new value changes what CNAs are kept and removed. 
+
+
+
+
+
+
+
+
+
+
+
