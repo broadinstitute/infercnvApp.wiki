@@ -45,8 +45,8 @@ The app will then open in a browser and look like so:
     <img align="left" src="images/HomePage.png" width="90%" hight="90%" />
 </p>
 
-
+ 
 &nbsp;&nbsp;
-<h1>Structure</h1>
+# Structure
 
 App Structure 
