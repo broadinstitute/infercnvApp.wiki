@@ -14,6 +14,7 @@ This is an R shiny app created as a user friendly way to run the R package infer
 - [Running](#running)
     + [Home](#home)
     + [Upload Files And Settings](#upload-files-and-settings)
+    + [Analysis Output](#analysis-output)
 
 &nbsp;
 
