@@ -46,7 +46,10 @@ The app will then open in a browser and look like so:
 </p>
 
  
-&nbsp;&nbsp;
+&nbsp
 # Structure
 
-App Structure 
+At the top of the app, there are the following three tabs:
+<p align="center">
+    <img width="90%" hight="90%" src="images/HomePage-mainTabsSmall.png" />
+</p>
