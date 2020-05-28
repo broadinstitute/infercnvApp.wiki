@@ -1,6 +1,6 @@
 &nbsp;
 <h1 align="center">InfercnvApp</h1>
-&nbsp;&nbsp;
+&nbsp;
 
 # Intro
 #### infercnvApp
@@ -129,6 +129,20 @@ This threshold can be adjusted by setting the Bayes Max Probability of Normal St
 
 ### Supplemental
 If infercnv was ran with the HMM and Bayesian mixture model option, diagnostic plots are created. The **Diagnostic Plots** tabs shows several different kinds of Bayesian diagnostic plots used to assess performance, convergence, and providing credibility intervals of the Bayesian mixture model on the identified CNAs. These plots tend to be more complex and difficult to interpret. 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
