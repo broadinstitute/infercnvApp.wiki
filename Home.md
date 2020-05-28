@@ -82,7 +82,7 @@ The **Running infercnv** tab includes insight into the many settings and options
 There are several files that may be needed depending on the analysis. Here users can upload their **Raw Counts Matrix**, **Sample Annotation File**, and **Gene Order File**. Additional information about these input files can be found [here](https://github.com/broadinstitute/inferCNV/wiki/File-Definitions)
 
 <p align="center">
-    <img width="90%" hight="90%" src="images/Step1.png" />
+    <img width="90%" hight="90%" src="images/AnalysisOutput.png" />
 </p>
 
 #### Raw Counts Matrix 
@@ -104,6 +104,10 @@ The basic settings are under the **Options** tab, while more advanced user setti
 
 ## Analysis Output 
 The **Analysis Output** tab is where the outputs for infercnv can be viewed. 
+
+<p align="center">
+    <img width="90%" hight="90%" src="images/Step1.png" />
+</p>
 
 ### Main Analysis Output 
 The **Main Analysis Output** sub-tab is where the final output, along with the preliminary output figures can be viewed. 
