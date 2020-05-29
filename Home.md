@@ -38,6 +38,11 @@ R
 ```
 &nbsp;
 
+### Requirement
+**Infercnv** must be installed in order to run infercnvApp.
+Installation information for infercnv can be found [here](https://github.com/broadinstitute/infercnv/wiki/Installing-infercnv)
+
+&nbsp;
 # Running
 In order to start the shiny app, the following function needs to be ran in R: 
 ```R 
