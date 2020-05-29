@@ -36,7 +36,6 @@ cd infercnvApp
 R
 > install.packages("./", repos=NULL, type="source")
 ```
-&nbsp;
 
 ### Requirement
 **Infercnv** must be installed in order to run infercnvApp.
