@@ -98,6 +98,8 @@ The sample annotation file is used to define the different cell types, and optio
 #### Gene Order Files 
 The gene ordering file provides the chromosomal location for each gene. The format is tab-delimited and has no column header, simply providing the gene name, chromosome, and gene span. 
 
+#### Example Data 
+Example data is provided with infercnv. The example data can be selected by clicking on the **Example Data** tab in the **Input Files To Initiate InferCNV** and checking the **Upload Example Data box**. 
 
 ### Step 2: Settings And Run Analysis 
 After the users files are uploaded in the first step, the user can adjust the settings and run infercnv.
